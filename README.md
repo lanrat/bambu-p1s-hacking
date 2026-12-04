@@ -4,9 +4,9 @@ This is a collection of files/resources to investigate the firmware on the Bambu
 
 ## Scan
 
-The AB Board, which contains the ESP32-S3 SOC has been X-ray scanned and can be found in [AB-board-esp32-scan.webp](./AP-board-esp32-scan.webp)
+The AP Board, which contains the ESP32-S3 SOC has been X-ray scanned and can be found in [AP-board-esp32-scan.webp](./AP-board-esp32-scan.webp)
 
-![AB-board-esp32-scan.webp](./AP-board-esp32-scan.webp)
+![AP-board-esp32-scan.webp](./AP-board-esp32-scan.webp)
 
 ## Firmware
 
